@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "MediaHarbor \u2014 Bulk Image & SVG Downloader",
+  "version": "1.0.0",
+  "description": "Scan any webpage for high-res images and inline SVGs, filter by size, and batch download.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "downloads",
+    "sidePanel",
+    "clipboardWrite"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Open MediaHarbor"
+  },
+  "side_panel": {
+    "default_path": "sidepanel/sidepanel.html"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
