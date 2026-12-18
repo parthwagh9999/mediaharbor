@@ -6,6 +6,16 @@
 
 ![MediaHarbor Preview](docs/preview.png)
 
+## What It Can Do (Screenshots)
+
+| 1. Media Discovery Scanner | 2. Visual Asset Grid |
+| :---: | :---: |
+| ![1. Media Discovery Scanner](docs/01-overview.png)<br>_Scans active pages for images, inline SVGs, and background visuals._ | ![2. Visual Asset Grid](docs/02-action.png)<br>_Displays resolution badges, dimensions, and copy/download actions._ |
+
+| 3. Format Filter (SVG Only) | 4. Bulk Export & Reset Filter |
+| :---: | :---: |
+| ![3. Format Filter (SVG Only)](docs/03-controls.png)<br>_Filter cleanly by SVG, PNG/JPG/WebP, or minimum pixel dimensions._ | ![4. Bulk Export & Reset Filter](docs/04-result.png)<br>_Download assets individually or batch-save all visible media._ |
+
 ## Overview
 Scan any webpage for high-res images and inline SVGs, filter by size, and batch download. Built using `Chrome Side Panel, Background Service Worker` with `chrome.storage.local` persistence and zero external dependencies.
 
@@ -53,6 +63,10 @@ background.js
 manifest.json
 docs/
   preview.png
+  01-overview.png
+  02-action.png
+  03-controls.png
+  04-result.png
 icons/
   icon128.png
   icon16.png
